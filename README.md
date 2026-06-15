@@ -1,0 +1,2 @@
+# University-Central-Internship-Company-Communication-Portal
+The University Central Internship &amp; Company Communication Portal is a centralized system that streamlines internship management. Students create profiles, upload CVs, apply, and track applications. Companies post opportunities, review candidates, and schedule interviews, while coordinators and admins oversee workflows for transparency.
